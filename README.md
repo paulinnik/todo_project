@@ -12,4 +12,5 @@ YourTodo — это простой и удобный веб-приложение
 - Приоритет важности задач с помощью цвета
 - Сортировка по приоритетам 
 
-##Дизайн https://www.figma.com/proto/jJWIhpMjf3nVHSCiAasLu7/YourTodo-project?node-id=0-1&t=Ro1puNYdxY6SDw0J-1
+## Дизайн 
+https://www.figma.com/proto/jJWIhpMjf3nVHSCiAasLu7/YourTodo-project?node-id=0-1&t=Ro1puNYdxY6SDw0J-1
