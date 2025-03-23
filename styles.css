@@ -43,16 +43,18 @@ h2 {
     font-size: 16px;
     cursor: pointer;
     border-radius: 5px;
+    width:200px;
 }
 
 .delete-all {
-    background: #b22222;
+    background: #A31621;
     color: white;
     border: none;
     padding: 10px;
     font-size: 16px;
     cursor: pointer;
     border-radius: 5px;
+    width:200px;
 }
 
 
@@ -97,7 +99,7 @@ h2 {
 
 .status {
     padding: 5px 10px;
-    background: #4caf50;
+    background: #459C60;
     color: white;
     border-radius: 3px;
 }
@@ -116,6 +118,7 @@ button.edit{
     cursor: pointer;
     font-size: 18px;
     border-radius: 5px;
+    text-decoration: none;
     
 }
 .task-info img{
@@ -154,6 +157,7 @@ button.edit{
     border: none;
     cursor: pointer;
     border-radius: 5px;
+    width:200px;
 }
 
 .dropdown-content {
@@ -163,6 +167,7 @@ button.edit{
     min-width: 160px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1;
+    width: 100%;
 }
 
 .dropdown-content button {
