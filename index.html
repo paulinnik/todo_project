@@ -10,11 +10,16 @@
 		<header>
 			<h1>YourTodo</h1>
 		</header>
-		<div class="container">
-			<main>
+		<main>
+			<div class="container">
 				<h2>All Tasks</h2>
 				<div class="buttons">
-					<button class="add-task" onclick="location.href='create-todoItem.html'">Add Task</button>
+					<button
+						class="add-task"
+						onclick="location.href='create-todoItem.html'"
+					>
+						Add Task
+					</button>
 					<button class="delete-all">Delete All Tasks</button>
 				</div>
 
@@ -22,16 +27,16 @@
 					<button class="dropbtn">Sort by priority</button>
 					<div class="dropdown-content">
 						<button>
-							<img src="flag-red.svg" alt="Priority 1" /> Priority 1
+							<img src="flag-red.svg" alt="Priority 1" class="dropdown-img"/> Priority 1
 						</button>
 						<button>
-							<img src="flag-orange.svg" alt="Priority 2" /> Priority 2
+							<img src="flag-orange.svg" alt="Priority 2" class="dropdown-img"/> Priority 2
 						</button>
 						<button>
-							<img src="flag-yellow.svg" alt="Priority 3" /> Priority 3
+							<img src="flag-yellow.svg" alt="Priority 3" class="dropdown-img"/> Priority 3
 						</button>
 						<button>
-							<img src="flag-gray.svg" alt="Priority 0" /> Priority 0
+							<img src="flag-gray.svg" alt="Priority 0" class="dropdown-img"/> Priority 0
 						</button>
 					</div>
 				</div>
@@ -44,14 +49,19 @@
 						</div>
 						<div class="task-actions">
 							<span class="status done">Done</span>
-							<button class="edit" onclick="location.href='editing-todoItem.html'">Edit</button>
+							<button
+								class="edit"
+								onclick="location.href='editing-todoItem.html'"
+							>
+								Edit
+							</button>
 						</div>
 						<div class="desc-Block">
 							<p>Description</p>
 						</div>
 					</div>
 				</div>
-			</main>
-		</div>
+			</div>
+		</main>
 	</body>
 </html>

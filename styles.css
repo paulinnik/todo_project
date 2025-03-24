@@ -181,7 +181,7 @@ button.edit{
     text-align: left;
 }
 
-.dropdown-content button img {
+.dropdown-img {
     width: 16px;
     height: 16px;
     margin-right: 8px;
