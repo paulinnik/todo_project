@@ -1,41 +1,294 @@
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: white;
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	background-color: white;
 }
 header {
-    background: #b2f5ea;
-    padding: 15px;
-    text-align: center;
-    font-size: 24px;
+	background: #b2f5ea;
+	padding: 15px;
+	text-align: center;
+	font-size: 24px;
 }
 
 header h1 {
-    margin: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+	margin: 0;
+	display: flex;
+	align-items: center; /* Выравнивает элементы по вертикали */
+	justify-content: center; /* Выравнивает элементы по горизонтали */
 }
 
 .container {
-    margin: 0 auto;
-    background: white;
-    padding: 20px;
-    }
-
+	margin: 0 auto;
+	background: white;
+	padding: 20px;
+}
 
 h2 {
-    margin-top: 20px;
+	margin-top: 20px;
 }
 
 .buttons {
-    display: flex;
-    gap: 10px;
-    margin: 15px 0;
+	display: flex;
+	gap: 10px;
+	margin: 15px 0;
 }
 
 .add-task {
+	background: #1f7a8c;
+	color: white;
+	border: none;
+	padding: 10px;
+	font-size: 16px;
+	cursor: pointer;
+	border-radius: 5px;
+	width: 200px;
+}
+.add-task:hover {
+	background-color: #155f6d;
+}
+.delete-all {
+	background: #a31621;
+	color: white;
+	border: none;
+	padding: 10px;
+	font-size: 16px;
+	cursor: pointer;
+	border-radius: 5px;
+	width: 200px;
+}
+.delete-all:hover {
+	background-color: #7c1119;
+}
+.task-list {
+	margin-top: 15px;
+}
+
+.task {
+	background: #c1fff2;
+	position: relative; /* Для позиционирования дочерних элементов ( чтобы actions находились там, где им положено)*/
+	padding: 15px;
+	margin-bottom: 15px;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	display: flex;
+	flex-direction: column;
+}
+.task-info {
+	display: flex;
+	align-items: center; /* Выравнивание по вертикали */
+	gap: 10px;
+}
+.task-info h3 {
+	margin: 0;
+}
+
+.task-info p {
+	margin: 5px 0 0;
+	font-size: 14px;
+}
+
+.task-actions {
+	position: absolute;
+	top: 10px;
+	right: 15px;
+	display: flex;
+	gap: 10px;
+}
+
+.status {
+	padding: 5px 10px;
+	background: #459c60;
+	color: white;
+	border-radius: 3px;
+}
+
+.status.done {
+	background: none;
+	border: 3px dashed #2e7d32;
+	color: #2e7d32;
+}
+
+.edit {
+	background: none;
+	border: 3 px solid gray;
+	padding: 5px 10px;
+	cursor: pointer;
+	font-size: 18px;
+	border-radius: 5px;
+	text-decoration: none;
+}
+
+.task-info img {
+	width: 16px;
+	height: 16px;
+	object-fit: contain;
+}
+
+.desc-Block {
+	margin-top: 15px;
+	padding: 12px;
+	background: #e8fcf8;
+	border-radius: 6px;
+	align-self: flex-start; /* Выравнивание по левому краю */
+	width: 100%;
+	box-sizing: border-box; /* Учет padding в ширине */
+}
+
+.desc-Block p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.5;
+}
+.dropdown {
+	position: relative; /*для абсолютно позиционированного меню*/
+	display: inline-block;
+	margin-bottom: 10px;
+}
+
+.dropbtn {
+	background-color: #1f7a8c;
+	color: white;
+	padding: 10px;
+	font-size: 16px;
+	border: none;
+	cursor: pointer;
+	border-radius: 5px;
+	width: 200px;
+}
+.dropbtn:hover{
+    background-color: #155f6d;
+}
+.dropdown-content {
+	display: none;
+	position: absolute; /*позиционируется относительно .dropdown*/
+	background-color: white;
+	min-width: 160px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	z-index: 1; /*Обеспечивает отображение поверх других элементов*/
+	width: 100%;
+}
+
+.dropdown-content button {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	padding: 10px;
+	border: none;
+	background: none;
+	cursor: pointer;
+	text-align: left;
+}
+
+.dropdown-img {
+	width: 16px;
+	height: 16px;
+	margin-right: 8px;
+}
+/* css для registration.html и login.html*/
+.dropdown:hover .dropdown-content {
+	display: block;
+}
+
+.main-login-registration{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    width: 100%;
+}
+
+.form-registration {
+	border: 1px solid #ccc;
+	border-radius: 10px;
+	padding: 30px;
+	width: 300px;
+}
+
+.form-registration h2 {
+	text-align: center;
+	margin-bottom: 20px;
+	font-weight: 600;
+}
+
+.form-registration label {
+	display: block;
+	margin-top: 10px;
+	margin-bottom: 5px;
+	font-size: 14px;
+}
+
+.form-registration input {
+	width: 93%;
+	padding: 10px;
+	background-color: #c9fff8;
+	border: none;
+	border-radius: 5px;
+	margin-bottom: 10px;
+}
+
+.form-registration button {
+	width: 100%;
+	padding: 10px;
+	background-color: #1b7688;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	font-weight: bold;
+	cursor: pointer;
+	margin-top: 10px;
+}
+
+.form-registration button:hover {
+	background-color: #155f6d;
+}
+.auth-link {
+    display: block;
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    width: 300px;
+}
+
+.auth-link p {
+    margin-bottom: 5px;
+}
+
+.auth-link a {
+    color: #1b7688;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* css для editing-todoItem.html и */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.task-input, .task-desc {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.task-desc {
+    height: 120px; 
+    overflow: auto; 
+    resize: none; 
+}
+
+.create-add-newtask {
     background: #1F7A8C;
     color: white;
     border: none;
@@ -43,113 +296,21 @@ h2 {
     font-size: 16px;
     cursor: pointer;
     border-radius: 5px;
-    width:200px;
-}
-
-.delete-all {
-    background: #A31621;
-    color: white;
-    border: none;
-    padding: 10px;
-    font-size: 16px;
-    cursor: pointer;
-    border-radius: 5px;
-    width:200px;
-}
-
-
-.task-list {
     margin-top: 15px;
+    width: 350px;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
 }
 
-.task {
-    background: #C1FFF2;
-    position: relative;
-    padding: 15px;
-    margin-bottom: 15px;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-    display: flex;
-    flex-direction: column;
-}
-.task-info {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    width: calc(100% - 120px);
-}
-.task-info h3 {
-    margin: 0;
-}
-
-.task-info p {
-    margin: 5px 0 0;
-    font-size: 14px;
-}
-
-
-.task-actions {
-   position: absolute;
-    top: 10px;
-    right: 15px;
-    display: flex;
-    gap: 10px;
-    
-}
-
-.status {
-    padding: 5px 10px;
-    background: #459C60;
-    color: white;
-    border-radius: 3px;
-}
-
-.status.done {
-    background: none;
-    border: 3px dashed #2e7d32;
-    color:#2e7d32;
-    
-}
-
-button.edit{
-    background: none;
-    border: 3 px solid gray;
-    padding: 5px 10px;
-    cursor: pointer;
-    font-size: 18px;
-    border-radius: 5px;
-    text-decoration: none;
-    
-}
-.task-info img{
-    width: 16px;
-    height: 16px;
-    object-fit: contain;
-}
-
-.desc-Block {
-    margin-top: 15px;
-    padding: 12px;
-    background: #E8FCF8;
-    border-radius: 6px;
-    align-self: flex-start; 
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.desc-Block p {
-    margin: 0;
-
-    font-size: 14px;
-    line-height: 1.5;
-}
-.dropdown {
+.dropdown-create-edit {
     position: relative;
     display: inline-block;
-    margin-bottom: 10px;
+    width: 100%;
+    margin-top: 10px;
 }
 
-.dropbtn {
+.dropdown-create-edit .dropbtn {
     background-color: #1F7A8C;
     color: white;
     padding: 10px;
@@ -157,20 +318,20 @@ button.edit{
     border: none;
     cursor: pointer;
     border-radius: 5px;
-    width:200px;
+    width: 100%;
+    text-align: left;
 }
 
-.dropdown-content {
+.dropdown-create-edit .dropdown-content {
     display: none;
     position: absolute;
     background-color: white;
-    min-width: 160px;
+    min-width: 100%;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1;
-    width: 100%;
 }
 
-.dropdown-content button {
+.dropdown-create-edit .dropdown-content button {
     display: flex;
     align-items: center;
     width: 100%;
@@ -181,12 +342,64 @@ button.edit{
     text-align: left;
 }
 
-.dropdown-img {
+.dropdown-create-edit .dropdown-content button img {
     width: 16px;
     height: 16px;
     margin-right: 8px;
 }
 
-.dropdown:hover .dropdown-content {
+.dropdown-create-edit:hover .dropdown-content {
     display: block;
+}
+.back-home {
+    display: block;
+    width: 200px;
+    margin-top: 30px;
+    padding: 10px 15px;
+    border: 2px solid #459C60;
+    color: #459C60;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.save-task, .delete-task{
+    background: #459C60;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+    width: 350px;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    text-decoration: none;
+}
+ .save-task:hover{
+    background: #327046;
+ }
+.checkbox-status{
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1F7A8C; 
+}
+.mark-task{
+    background: #1F7A8C;
+}
+
+.delete-task{
+    background: #A31621;
+}
+.delete-task:hover{
+    background: #7c1119;
 }
