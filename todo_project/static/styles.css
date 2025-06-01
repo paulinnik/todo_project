@@ -108,7 +108,11 @@ h2 {
 	border: 3px dashed #2e7d32;
 	color: #2e7d32;
 }
-
+.status.not-done {
+	background: none;
+	border: 3px dashed #a31621;
+	color: #a31621;
+}
 .edit {
 	background: none;
 	border: 3 px solid gray;
@@ -460,9 +464,9 @@ input[type='checkbox'] {
 }
 .logout-btn {
 	position: absolute;
-	top: 1rem;
+	top: 25px;
 	right: 1rem;
-	background-color: #ff4444;
+	background-color: #a31621;
 	color: white;
 	border: none;
 	padding: 0.5rem 1rem;
@@ -471,5 +475,5 @@ input[type='checkbox'] {
 }
 
 .logout-btn:hover {
-	background-color: #cc0000;
+	background-color: #7c1119;
 }
