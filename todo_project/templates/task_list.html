@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>YourTodo</title>
+	<link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+	<header>
+		<h1>YourTodo</h1>
+		<button id="logout-btn" class="logout-btn">Logout</button>
+	</header>
+	<main>
+		<div class="container">
+			<h2>All Tasks</h2>
+			<div class="buttons">
+				<a href="/tasks/create/">
+					<button class="add-task">Add Task</button>
+				</a>
+				<button class="delete-all">Delete All Tasks</button>
+			</div>
+
+			<div class="dropdown">
+				<button class="dropbtn">Sort by priority</button>
+				<div class="dropdown-content">
+					<button data-priority="1">
+						<img src="/static/flag-red.svg" alt="Priority 1" class="dropdown-img">
+						Priority 1
+					</button>
+					<button data-priority="2">
+						<img src="/static/flag-orange.svg" alt="Priority 2" class="dropdown-img">
+						Priority 2
+					</button>
+					<button data-priority="3">
+						<img src="/static/flag-yellow.svg" alt="Priority 3" class="dropdown-img">
+						Priority 3
+					</button>
+					<button data-priority="0">
+						<img src="/static/flag-gray.svg" alt="Priority 0" class="dropdown-img">
+						Priority 0
+					</button>
+				</div>
+			</div>
+
+			<div class="task-list" id="task-list">
+				<!-- Задачи будут добавлены через JavaScript -->
+			</div>
+		</div>
+	</main>
+	<div id="confirmModal" class="modalWindow">
+		<div class="modalContent">
+			<p>Are you sure you want to delete all tasks?</p>
+			<div class="modalButtons">
+				<button id="confirmDelete" class="confirmButton">Delete</button>
+				<button id="cancelDelete" class="cancelButton">Cancel</button>
+			</div>
+		</div>
+	</div>
+	<script src="/static/scripts.js"></script>
+</body>
+
+</html>

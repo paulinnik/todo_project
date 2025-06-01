@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Task</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>YourTodo</h1>
+        <button id="logout-btn" class="logout-btn">Logout</button>
+    </header>
+    <div class="container">
+        <a href="/tasks/" class="back-home">Back to all tasks</a>
+        <h2>Create New Task</h2>
+        <div id="success-message" style="display: none;"></div>
+        <div id="error-message" style="display: none;"></div>
+        <form id="task-form">
+            <label for="task-title">Task Title</label>
+            <input type="text" id="task-title" class="task-input" placeholder="Enter task title..." required />
+
+            <label for="priority">Priority</label>
+            <div class="dropdown-create-edit">
+                <button type="button" class="dropbtn" id="priority-btn">Select Priority</button>
+                <div class="dropdown-content">
+                    <button type="button" data-priority="1">
+                        <img src="/static/flag-red.svg" alt="Priority 1" /> Priority 1
+                    </button>
+                    <button type="button" data-priority="2">
+                        <img src="/static/flag-orange.svg" alt="Priority 2" /> Priority 2
+                    </button>
+                    <button type="button" data-priority="3">
+                        <img src="/static/flag-yellow.svg" alt="Priority 3" /> Priority 3
+                    </button>
+                    <button type="button" data-priority="0">
+                        <img src="/static/flag-gray.svg" alt="Priority 0" /> Priority 0
+                    </button>
+                </div>
+            </div>
+
+            <label for="task-desc">Task Description</label>
+            <textarea id="task-desc" class="task-desc" placeholder="Enter task description..."></textarea>
+            <label for="status">Status</label>
+            <label class="checkbox-status">
+                <input type="checkbox" id="status" />Done
+            </label>
+            <button type="submit" class="save-task">Save</button>
+        </form>
+    </div>
+    <script src="/static/scripts.js"></script>
+</body>
+
+</html>
